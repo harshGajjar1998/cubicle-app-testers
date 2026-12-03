@@ -214,5 +214,221 @@
     "locale": "en-IN",
     "geo": [12.9716, 77.5946],
     "device": {"name": "Galaxy S24, Chrome (Chromium)", "emulate": "Galaxy S24", "theme": "light", "increase_contrast": true}
+  },
+  {
+    "id": "sa_a05_a7",
+    "platform": "android",
+    "profile": "Field sales executive, 26, budget Samsung, default text.",
+    "goal": "Visit every screen of the app (briefs/cubicle-screens.md) and report anything cut off, overlapping, unreadable or laid out differently at this screen size, text size and theme.",
+    "locale": "en-IN",
+    "geo": [20.3893, 72.9106],
+    "device": {"name": "Galaxy A05 size, Android 7, text x1.0, light", "profile": "samsung_a05", "android_api": 24, "font_scale": 1.0, "theme": "light"}
+  },
+  {
+    "id": "sa_a05_a8",
+    "platform": "android",
+    "profile": "Store keeper, 58, old Samsung, the largest text size.",
+    "goal": "Visit every screen of the app (briefs/cubicle-screens.md) and report anything cut off, overlapping, unreadable or laid out differently at this screen size, text size and theme.",
+    "locale": "en-IN",
+    "geo": [20.3893, 72.9106],
+    "device": {"name": "Galaxy A05 size, Android 8, text x2.0, light", "profile": "samsung_a05", "android_api": 26, "font_scale": 2.0, "theme": "light"}
+  },
+  {
+    "id": "sa_a05_a9",
+    "platform": "android",
+    "profile": "Delivery supervisor, 40, old phone, large text.",
+    "goal": "Visit every screen of the app (briefs/cubicle-screens.md) and report anything cut off, overlapping, unreadable or laid out differently at this screen size, text size and theme.",
+    "locale": "en-IN",
+    "geo": [20.3893, 72.9106],
+    "device": {"name": "Galaxy A05 size, Android 9, text x1.3, light", "profile": "samsung_a05", "android_api": 28, "font_scale": 1.3, "theme": "light"}
+  },
+  {
+    "id": "sa_a05_a13",
+    "platform": "android",
+    "profile": "Production worker, 30, small phone, dark mode.",
+    "goal": "Visit every screen of the app (briefs/cubicle-screens.md) and report anything cut off, overlapping, unreadable or laid out differently at this screen size, text size and theme.",
+    "locale": "en-IN",
+    "geo": [20.3893, 72.9106],
+    "device": {"name": "Galaxy A05 size, Android 13, text x1.15, dark", "profile": "samsung_a05", "android_api": 33, "font_scale": 1.15, "theme": "dark"}
+  },
+  {
+    "id": "sa_s24_a10",
+    "platform": "android",
+    "profile": "HR executive, 28, the smallest text size.",
+    "goal": "Visit every screen of the app (briefs/cubicle-screens.md) and report anything cut off, overlapping, unreadable or laid out differently at this screen size, text size and theme.",
+    "locale": "en-IN",
+    "geo": [20.3893, 72.9106],
+    "device": {"name": "Galaxy S24 size, Android 10, text x0.85, light", "profile": "samsung_s24", "android_api": 29, "font_scale": 0.85, "theme": "light"}
+  },
+  {
+    "id": "sa_s24_a11",
+    "platform": "android",
+    "profile": "Accountant, 35, dark mode, slightly larger text.",
+    "goal": "Visit every screen of the app (briefs/cubicle-screens.md) and report anything cut off, overlapping, unreadable or laid out differently at this screen size, text size and theme.",
+    "locale": "en-IN",
+    "geo": [20.3893, 72.9106],
+    "device": {"name": "Galaxy S24 size, Android 11, text x1.15, dark", "profile": "samsung_s24", "android_api": 30, "font_scale": 1.15, "theme": "dark"}
+  },
+  {
+    "id": "sa_s24_a15",
+    "platform": "android",
+    "profile": "Senior manager, 61, dark mode, the largest text.",
+    "goal": "Visit every screen of the app (briefs/cubicle-screens.md) and report anything cut off, overlapping, unreadable or laid out differently at this screen size, text size and theme.",
+    "locale": "en-IN",
+    "geo": [20.3893, 72.9106],
+    "device": {"name": "Galaxy S24 size, Android 15, text x2.0, dark", "profile": "samsung_s24", "android_api": 35, "font_scale": 2.0, "theme": "dark"}
+  },
+  {
+    "id": "sa_ultra_a12",
+    "platform": "android",
+    "profile": "Sales head, 45, big phone, default text.",
+    "goal": "Visit every screen of the app (briefs/cubicle-screens.md) and report anything cut off, overlapping, unreadable or laid out differently at this screen size, text size and theme.",
+    "locale": "en-IN",
+    "geo": [20.3893, 72.9106],
+    "device": {"name": "Galaxy S24 Ultra size, Android 12, text x1.0, light", "profile": "samsung_s24_ultra", "android_api": 31, "font_scale": 1.0, "theme": "light"}
+  },
+  {
+    "id": "sa_ultra_a16",
+    "platform": "android",
+    "profile": "Owner, 52, newest Samsung, dark mode, large text.",
+    "goal": "Visit every screen of the app (briefs/cubicle-screens.md) and report anything cut off, overlapping, unreadable or laid out differently at this screen size, text size and theme.",
+    "locale": "en-IN",
+    "geo": [20.3893, 72.9106],
+    "device": {"name": "Galaxy S24 Ultra size, Android 16, text x1.5, dark", "profile": "samsung_s24_ultra", "android_api": 36, "font_scale": 1.5, "theme": "dark"}
+  },
+  {
+    "id": "sa_flip_a12l",
+    "platform": "android",
+    "profile": "Marketing lead, 33, tall flip phone, dark mode.",
+    "goal": "Visit every screen of the app (briefs/cubicle-screens.md) and report anything cut off, overlapping, unreadable or laid out differently at this screen size, text size and theme.",
+    "locale": "en-IN",
+    "geo": [20.3893, 72.9106],
+    "device": {"name": "Galaxy Z Flip size, Android 12L, text x1.3, dark", "profile": "samsung_z_flip", "android_api": 32, "font_scale": 1.3, "theme": "dark"}
+  },
+  {
+    "id": "sa_flip_a13",
+    "platform": "android",
+    "profile": "Office admin, 50, flip phone, the largest text.",
+    "goal": "Visit every screen of the app (briefs/cubicle-screens.md) and report anything cut off, overlapping, unreadable or laid out differently at this screen size, text size and theme.",
+    "locale": "en-IN",
+    "geo": [20.3893, 72.9106],
+    "device": {"name": "Galaxy Z Flip size, Android 13, text x2.0, light", "profile": "samsung_z_flip", "android_api": 33, "font_scale": 2.0, "theme": "light"}
+  },
+  {
+    "id": "sa_fold_a14",
+    "platform": "android",
+    "profile": "Project manager, 38, unfolded Fold, dark mode.",
+    "goal": "Visit every screen of the app (briefs/cubicle-screens.md) and report anything cut off, overlapping, unreadable or laid out differently at this screen size, text size and theme.",
+    "locale": "en-IN",
+    "geo": [20.3893, 72.9106],
+    "device": {"name": "Galaxy Z Fold inner screen, Android 14, text x1.0, dark", "profile": "samsung_z_fold", "android_api": 34, "font_scale": 1.0, "theme": "dark"}
+  },
+  {
+    "id": "sa_fold_a15",
+    "platform": "android",
+    "profile": "Director, 47, unfolded Fold, large text.",
+    "goal": "Visit every screen of the app (briefs/cubicle-screens.md) and report anything cut off, overlapping, unreadable or laid out differently at this screen size, text size and theme.",
+    "locale": "en-IN",
+    "geo": [20.3893, 72.9106],
+    "device": {"name": "Galaxy Z Fold inner screen, Android 15, text x1.5, light", "profile": "samsung_z_fold", "android_api": 35, "font_scale": 1.5, "theme": "light"}
+  },
+  {
+    "id": "sa_tab_a14",
+    "platform": "android",
+    "profile": "Receptionist, 29, shared office tablet.",
+    "goal": "Visit every screen of the app (briefs/cubicle-screens.md) and report anything cut off, overlapping, unreadable or laid out differently at this screen size, text size and theme.",
+    "locale": "en-IN",
+    "geo": [20.3893, 72.9106],
+    "device": {"name": "Galaxy Tab S9 size, Android 14, text x1.15, light", "profile": "samsung_tab_s9", "android_api": 34, "font_scale": 1.15, "theme": "light"}
+  },
+  {
+    "id": "sa_tab_a16",
+    "platform": "android",
+    "profile": "HR manager, 55, tablet, dark mode, the largest text.",
+    "goal": "Visit every screen of the app (briefs/cubicle-screens.md) and report anything cut off, overlapping, unreadable or laid out differently at this screen size, text size and theme.",
+    "locale": "en-IN",
+    "geo": [20.3893, 72.9106],
+    "device": {"name": "Galaxy Tab S9 size, Android 16, text x2.0, dark", "profile": "samsung_tab_s9", "android_api": 36, "font_scale": 2.0, "theme": "dark"}
+  },
+  {
+    "id": "ip_se_small",
+    "platform": "ios",
+    "profile": "Intern, 22, smallest iPhone, small text.",
+    "goal": "Visit every screen of the app (briefs/cubicle-screens.md) and report anything cut off, overlapping, unreadable or laid out differently at this screen size, text size and theme.",
+    "locale": "en-IN",
+    "geo": [19.076, 72.8777],
+    "device": {"simulator": "iPhone SE (3rd generation)", "ios": 18, "text_size": "small", "theme": "light"}
+  },
+  {
+    "id": "ip_se_ax3",
+    "platform": "ios",
+    "profile": "Retired officer, 66, smallest iPhone, the largest accessibility text, dark mode.",
+    "goal": "Visit every screen of the app (briefs/cubicle-screens.md) and report anything cut off, overlapping, unreadable or laid out differently at this screen size, text size and theme.",
+    "locale": "en-IN",
+    "geo": [19.076, 72.8777],
+    "device": {"simulator": "iPhone SE (3rd generation)", "ios": 18, "text_size": "accessibility-extra-extra-extra-large", "theme": "dark"}
+  },
+  {
+    "id": "ip_16e",
+    "platform": "ios",
+    "profile": "Sales executive, 27, default text, dark mode.",
+    "goal": "Visit every screen of the app (briefs/cubicle-screens.md) and report anything cut off, overlapping, unreadable or laid out differently at this screen size, text size and theme.",
+    "locale": "en-IN",
+    "geo": [19.076, 72.8777],
+    "device": {"simulator": "iPhone 16e", "ios": 18, "text_size": "large", "theme": "dark"}
+  },
+  {
+    "id": "ip_16",
+    "platform": "ios",
+    "profile": "Branch manager, 50, the largest standard text.",
+    "goal": "Visit every screen of the app (briefs/cubicle-screens.md) and report anything cut off, overlapping, unreadable or laid out differently at this screen size, text size and theme.",
+    "locale": "en-IN",
+    "geo": [19.076, 72.8777],
+    "device": {"simulator": "iPhone 16", "ios": 18, "text_size": "extra-extra-extra-large", "theme": "light"}
+  },
+  {
+    "id": "ip_16plus",
+    "platform": "ios",
+    "profile": "Designer, 31, big iPhone, slightly smaller text, dark mode.",
+    "goal": "Visit every screen of the app (briefs/cubicle-screens.md) and report anything cut off, overlapping, unreadable or laid out differently at this screen size, text size and theme.",
+    "locale": "en-IN",
+    "geo": [19.076, 72.8777],
+    "device": {"simulator": "iPhone 16 Plus", "ios": 18, "text_size": "medium", "theme": "dark"}
+  },
+  {
+    "id": "ip_16pro",
+    "platform": "ios",
+    "profile": "Finance manager, 48, accessibility text.",
+    "goal": "Visit every screen of the app (briefs/cubicle-screens.md) and report anything cut off, overlapping, unreadable or laid out differently at this screen size, text size and theme.",
+    "locale": "en-IN",
+    "geo": [19.076, 72.8777],
+    "device": {"simulator": "iPhone 16 Pro", "ios": 18, "text_size": "accessibility-medium", "theme": "light"}
+  },
+  {
+    "id": "ip_16promax",
+    "platform": "ios",
+    "profile": "Owner, 57, biggest iPhone, large accessibility text, dark mode.",
+    "goal": "Visit every screen of the app (briefs/cubicle-screens.md) and report anything cut off, overlapping, unreadable or laid out differently at this screen size, text size and theme.",
+    "locale": "en-IN",
+    "geo": [19.076, 72.8777],
+    "device": {"simulator": "iPhone 16 Pro Max", "ios": 18, "text_size": "accessibility-extra-large", "theme": "dark"}
+  },
+  {
+    "id": "ip_ipadmini",
+    "platform": "ios",
+    "profile": "Trainer, 36, small iPad, default text.",
+    "goal": "Visit every screen of the app (briefs/cubicle-screens.md) and report anything cut off, overlapping, unreadable or laid out differently at this screen size, text size and theme.",
+    "locale": "en-IN",
+    "geo": [19.076, 72.8777],
+    "device": {"simulator": "iPad mini (A17 Pro)", "ios": 18, "text_size": "large", "theme": "light"}
+  },
+  {
+    "id": "ip_ipadpro",
+    "platform": "ios",
+    "profile": "Director, 44, big iPad, larger text, dark mode.",
+    "goal": "Visit every screen of the app (briefs/cubicle-screens.md) and report anything cut off, overlapping, unreadable or laid out differently at this screen size, text size and theme.",
+    "locale": "en-IN",
+    "geo": [19.076, 72.8777],
+    "device": {"simulator": "iPad Pro 13-inch (M4)", "ios": 18, "text_size": "extra-large", "theme": "dark"}
   }
 ]

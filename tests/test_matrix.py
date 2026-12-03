@@ -237,7 +237,8 @@ class Personas(unittest.TestCase):
                     self.assertTrue(d["simulator"].startswith(("iPhone", "iPad")))
                     self.assertIsInstance(d["ios"], int)
                 else:
-                    self.assertIn(d["android_api"], range(29, 37))
+                    # 24-28 (Android 7-9) are the Cubicle minimum, experimental: no system dark mode there
+                    self.assertIn(d["android_api"], range(24 if p["id"].startswith("sa_") else 29, 37))
                     self.assertTrue(0.8 <= float(d["font_scale"]) <= 2.0)
                     self.assertTrue(d["profile"] and d["name"])
 
