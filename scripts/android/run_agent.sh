@@ -30,6 +30,8 @@ export APP_ID
 case "$APP_ID" in ""|*[!A-Za-z0-9._-]*) echo "::error::invalid app id from the APK or app_id: refusing to pass it to adb"; exit 1 ;; esac
 adb install -r -g app.apk || adb install -r app.apk
 adb shell settings put system font_scale "${FONT_SCALE:-1.0}"
+# Same timezone as the Cubicle server (Asia/Kolkata), so "today" matches between screens.
+adb shell setprop persist.sys.timezone Asia/Kolkata 2>/dev/null || adb shell service call alarm 3 s16 Asia/Kolkata >/dev/null 2>&1 || true
 # Samsung-sized screens: GitHub's avdmanager ignores custom device files, so the emulator boots
 # as pixel_6 and takes the Samsung screen size and density here (same dp size as the real phone).
 case "${SCREEN_PROFILE:-}" in
@@ -44,7 +46,8 @@ esac
 if [ -n "$SCREEN" ]; then
   adb shell wm size "$SCREEN" && adb shell wm density "$DPI"
   sleep 3
-  echo "Screen set to $SCREEN at $DPI dpi for $SCREEN_PROFILE: $(adb shell wm size | tr -d '' | tail -1)"
+  echo "Screen set to $SCREEN at $DPI dpi for $SCREEN_PROFILE: $(adb shell wm size | tr -d '
+' | tail -1)"
 fi
 [ "${THEME:-light}" = dark ] && adb shell cmd uimode night yes
 # High contrast text and color blindness filter. Animations are already off on every emulator (disable-animations in the workflow).
