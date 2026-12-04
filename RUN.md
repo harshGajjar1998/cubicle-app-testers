@@ -44,7 +44,7 @@ python scripts/dashboard.py runs/<id>    # screen map and tap heat map, on this 
 
 ## Screen tour on Samsung sizes and every iPhone (Dec 2026)
 `briefs/cubicle-screens.md` opens every screen once and reports layout problems. Phones are in `personas.json`:
-- **Android** (`sa_*`): Samsung-sized screens from `devices/samsung.xml` (A05, S24, S24 Ultra, Z Flip, Z Fold inner, Tab S9), Android 7 to 16, text x0.85 to x2.0, light and dark. Stock Android at the same size and density, not Samsung's One UI. Android 7–9 have no system dark mode, so those run light.
+- **Android** (`sa_*`): Samsung-sized screens (the emulator boots as pixel_6, then `scripts/android/run_agent.sh` sets the Samsung size and density with `wm size`/`wm density`) (A05, S24, S24 Ultra, Z Flip, Z Fold inner, Tab S9), Android 7 to 16, text x0.85 to x2.0, light and dark. Stock Android at the same size and density, not Samsung's One UI. Android 7–9 have no system dark mode, so those run light. Android 7 (`sa_a05_a7`) never finished booting on GitHub (run 47216217925, 2 h), so it is left out.
 - **iOS** (`ip_*`): iPhone SE, 16e, 16, 16 Plus, 16 Pro, 16 Pro Max, iPad mini and iPad Pro on iOS 18 (the only version on GitHub's Macs), text sizes from small to accessibility XXXL, light and dark.
 
 First run (8 phones), then the rest:
@@ -54,7 +54,7 @@ gh workflow run agent-testers.yml \
   -f android_build='set -- $BUILD_ARGS_SECRET; curl -fsSL -o app.apk "$1"' -f apk_path=app.apk \
   -f ios_build='set -- $BUILD_ARGS_SECRET; curl -fsSL -o ios.tgz "$2" && mkdir -p iosx && tar xzf ios.tgz -C iosx && mv "$(find iosx -maxdepth 3 -name "*.app" | head -1)" Cubicle.app' \
   -f ios_app_path=Cubicle.app \
-  -f android_personas=sa_a05_a7,sa_s24_a11,sa_flip_a13,sa_fold_a14,sa_tab_a14 \
+  -f android_personas=sa_s24_a11,sa_flip_a13,sa_fold_a14,sa_tab_a14 \
   -f ios_personas=ip_se_small,ip_16promax,ip_ipadmini
 ```
 Rest: `android_personas=sa_a05_a8,sa_a05_a9,sa_a05_a13,sa_s24_a10,sa_s24_a15,sa_ultra_a12,sa_ultra_a16,sa_flip_a12l,sa_fold_a15,sa_tab_a16` and `ios_personas=ip_se_ax3,ip_16e,ip_16,ip_16plus,ip_16pro,ip_ipadpro`.

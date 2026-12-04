@@ -273,9 +273,6 @@ jobs:
           sudo systemctl restart dnsmasq
           for h in $HOSTS; do for ip in $(dig +short A "$h" @8.8.8.8 | grep -E '^[0-9.]+$'); do sudo iptables -I OUTPUT -d "$ip" -j REJECT; done; done
 
-      - name: Samsung-sized screen profiles (devices/samsung.xml)
-        run: if [ -f devices/samsung.xml ]; then mkdir -p ~/.android && cp devices/samsung.xml ~/.android/devices.xml; fi
-
       - name: Device profile (fallback to pixel_6)
         id: profile
         env: { WANTED: "${{ matrix.profile }}" }
@@ -333,6 +330,7 @@ jobs:
           PERSONA: ${{ matrix.persona }}
           DEVICE: ${{ matrix.device }}
           FONT_SCALE: ${{ matrix.font_scale }}
+          SCREEN_PROFILE: ${{ matrix.profile }}
           THEME: ${{ matrix.theme }}
           INCREASE_CONTRAST: ${{ matrix.increase_contrast }}
           COLOR_FILTER: ${{ matrix.color_filter }}

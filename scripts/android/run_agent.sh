@@ -30,6 +30,22 @@ export APP_ID
 case "$APP_ID" in ""|*[!A-Za-z0-9._-]*) echo "::error::invalid app id from the APK or app_id: refusing to pass it to adb"; exit 1 ;; esac
 adb install -r -g app.apk || adb install -r app.apk
 adb shell settings put system font_scale "${FONT_SCALE:-1.0}"
+# Samsung-sized screens: GitHub's avdmanager ignores custom device files, so the emulator boots
+# as pixel_6 and takes the Samsung screen size and density here (same dp size as the real phone).
+case "${SCREEN_PROFILE:-}" in
+  samsung_a05)       SCREEN="720x1600";  DPI=320 ;;
+  samsung_s24)       SCREEN="1080x2340"; DPI=440 ;;
+  samsung_s24_ultra) SCREEN="1440x3120"; DPI=560 ;;
+  samsung_z_flip)    SCREEN="1080x2640"; DPI=420 ;;
+  samsung_z_fold)    SCREEN="1856x2160"; DPI=420 ;;
+  samsung_tab_s9)    SCREEN="1600x2560"; DPI=320 ;;
+  *) SCREEN="" ;;
+esac
+if [ -n "$SCREEN" ]; then
+  adb shell wm size "$SCREEN" && adb shell wm density "$DPI"
+  sleep 3
+  echo "Screen set to $SCREEN at $DPI dpi for $SCREEN_PROFILE: $(adb shell wm size | tr -d '' | tail -1)"
+fi
 [ "${THEME:-light}" = dark ] && adb shell cmd uimode night yes
 # High contrast text and color blindness filter. Animations are already off on every emulator (disable-animations in the workflow).
 # Color blindness simulation is applied directly to screenshots in scripts/android/screen.py, since SurfaceFlinger's
